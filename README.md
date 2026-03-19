@@ -6,12 +6,6 @@ All experiments were performed using daily public transportation ridership data.
 
 ---
 
-## Project File
-
-* rnn_forcasting.py – End-to-end implementation of time series forecasting using ARIMA and multiple deep learning models
-
----
-
 # Objective
 
 The goals of this work were:
